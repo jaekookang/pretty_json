@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pretty-json-cli"
+version = "2.0.0"
+description = "A comprehensive command-line tool for JSON/JSONL processing"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["json", "jsonl", "pretty-print", "cli", "formatter", "validation"]
+authors = [
+    {name = "Jaekoo Kang"}
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+pretty-json = "pretty_json:main"
+pj = "pretty_json:main"
+
+[project.urls]
+"Homepage" = "https://github.com/jaekookang/pretty_json"
+"Bug Tracker" = "https://github.com/jaekookang/pretty_json/issues"
+
+[tool.setuptools]
+py-modules = ["pretty_json"]
